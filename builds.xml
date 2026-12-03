@@ -1,7 +1,7 @@
 <builds>
   <build>
     <name>BOC LEGEND</name>
-    <version>1.3</version>
+    <version>1.4</version>
     <icon>https://raw.githubusercontent.com/boclegendk/boc/main/icon.jpg</icon>
     <fanart>https://raw.githubusercontent.com/boclegendk/boc/main/fanart.jpg</fanart>
     <description>Custom Netflix-style Povflix + Redlight build by BOC LEGEND,</description>
