@@ -1,0 +1,8 @@
+1
+|||
+Welcome to BOC LEGEND v1.5!
+
+- Fixed screensaver with Bing Photos of the Week
+- Fast 2-second SlyGuy Trailers
+- Cleaned repos & optimized performance
+- Enjoy and Thanks For Supporting BOC Legend.
