@@ -1,9 +1,9 @@
-2
+3
 |||
-Welcome to BOC LEGEND v1.5!
+NEW BUILD: BOC LEGEND LITE (v1.0) is now live!
 
-- Fixed screensaver with Bing Photos of the Week
-- Fast 2-second SlyGuy Trailers
-- Cleaned repos & optimized performance
-- For Live TV: Install PVR IPTV Simple Client (Kodi Repo > PVR clients)
+- Ultra-lean Movies & TV Shows build (no IPTV/Live TV)
+- Super fast boot & extra RAM headroom for Fire Sticks
+- Plus BOC LEGEND v1.5 (with Live TV: install PVR IPTV Simple Client)
+- Fast 2-second SlyGuy Trailers & Bing Photos screensaver
 - Enjoy and Thanks For Supporting BOC Legend
