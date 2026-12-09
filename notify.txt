@@ -1,11 +1,14 @@
 3
 |||
-NEW BUILD: BOC LEGEND LITE (v1.1) is now live!
-
+NEW BUILD: BOC LEGEND LITE (v1.1) is now LIVE.
 - Ultra-lean Movies & TV Shows build (no IPTV/Live TV)
 - Super fast boot & extra RAM headroom for Fire Sticks
-- Plus BOC LEGEND v1.6 (with Live TV: install PVR IPTV Simple Client)
-- YouTube Kiosk added to Both Builds Enjoy
-- Resole URL Settings Reconfigured priority TorBox PlayBack
-- Fast 2-second SlyGuy Trailers & Bing Photos screensaver
+- Will Update BOC LEGEND LITE soon to (v1.2)
+
+NEW BUILD: BOC LEGEND (v1.7) is now LIVE.
+- with Live Aussie TV channels: To enable select ADDONS: Program ADDONS: IPTV Merge: RERUN a Merge.
+- YouTube Kiosk REMOVED if you want YouTube install SmartTube
+- Resovle URL Settings Reconfigured priority TorBox PlayBack
+- Updated Movie & TV Trailers for a smoother playback and transition & Bing Photos screensaver added
 - Enjoy and Thanks For Supporting BOC Legend
+- Always available ready to assist. You Know How to FIND me
