@@ -9,7 +9,7 @@
   </build>
    <build>
     <name>BOC LEGEND LITE</name>
-    <version>1.2</version>
+    <version>1.3</version>
     <icon>https://raw.githubusercontent.com/boclegendk/boc/main/icon.jpg</icon>
     <fanart>https://raw.githubusercontent.com/boclegendk/boc/main/fanart.jpg</fanart>
     <description>Custom Netflix-style Povflix + Redlight build by BOC LEGEND Lean fast Movies TV Shows build (no Live TV/IPTV).</description>
