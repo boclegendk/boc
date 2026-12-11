@@ -1,6 +1,7 @@
-3
+4
 |||
-NEW BUILD: BOC LEGEND LITE (v1.2) is now LIVE.
+NEW BUILD: BOC LEGEND LITE (v1.3) is now LIVE.
+- Complete Overhaul of the Custom Build. It is Awesome.
 - Ultra-lean Movies & TV Shows build (no IPTV/Live TV).
 - Super fast boot & extra RAM headroom for Fire Sticks.
 - YouTube Kiosk Removed if you want YouTube install SmartTube.
@@ -11,7 +12,7 @@ NEW BUILD: BOC LEGEND (v1.7) is now LIVE.
 - IPTV Merge: RERUN a Merge to enable Live TV.
 - YouTube Kiosk REMOVED if you want YouTube install SmartTube.
 - SmartTube Link added to Side Menu.
-- Resovle URL Settings Reconfigured priority TorBox PlayBack.
+- ResovleURL Settings Reconfigured priority TorBox PlayBack.
 - Updated Movie & TV Trailers for a smoother playback and transition.
 - Bing Photos screensaver added.
 - Enjoy and Thanks For Supporting BOC Legend Custom Builds.
