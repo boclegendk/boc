@@ -1,10 +1,10 @@
 <builds>
   <build>
     <name>BOC LEGEND</name>
-    <version>1.7</version>
+    <version>1.8</version>
     <icon>https://raw.githubusercontent.com/boclegendk/boc/main/icon.jpg</icon>
     <fanart>https://raw.githubusercontent.com/boclegendk/boc/main/fanart.jpg</fanart>
-    <description>Custom Netflix-style Povflix + Redlight build by BOC LEGEND,</description>
+    <description>Custom Netflix-style Povflix + POV video addon incl Aussie LIVE TV, LOOP LIVE TV and LOOP SPORTS. build by BOC LEGEND,</description>
 <url>https://www.dropbox.com/scl/fi/m4y9ggil0lxxojxryapkk/BOC11226c.zip?rlkey=gxkjoy1chpos9txbzfkhvl41u&st=kvrhla2k&dl=1</url>
   </build>
    <build>
