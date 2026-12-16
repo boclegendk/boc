@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="repository.boclegend" name="BOC LEGEND Repository" version="1.0.0" provider-name="BOC LEGEND">
+    <extension point="xbmc.addon.repository" name="BOC LEGEND Repository">
+        <dir>
+            <info compressed="false">https://boclegendk.github.io/boc/zips/addons.xml</info>
+            <checksum>https://boclegendk.github.io/boc/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://boclegendk.github.io/boc/zips</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>BOC LEGEND Official Repository</summary>
+        <description>Auto-updates for BOC LEGEND Wizard and addons.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.jpg</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.program.boclegendwizard" name="[B][COLOR chartreuse]BOC LEGEND[/COLOR][/B]" version="1.0.9" provider-name="BOC LEGEND">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0"/>
+		<import addon="script.module.requests" version="2.31.0"/>
+	</requires>
+	<extension point="xbmc.python.pluginsource" library="addon.py">
+		<provides>executable</provides>
+	</extension>
+	<extension point="xbmc.service" library="service.py" />
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">BOC Legend is a custom build for Kodi. Has some code from Aftermath Wizard by Surfacingx. Skin Switch by OpenELEQ. Base code by BYB. Credits to them and all others who contributed. Please report any bugs to @slamious on Telegram/Twitter.</summary>
+		<description lang="en_GB">BOC LEGEND</description>
+		<disclaimer lang="en_GB">This Addon contains no content</disclaimer>
+		<language>en</language>
+		<platform>all</platform>
+		<license>GPL-2.0-or-later</license>
+		<forum></forum>
+		<website></website> 
+		<email></email>
+		<source></source>
+		<news></news>
+		<assets>
+				<icon>resources/icon.jpg</icon>
+				<fanart>resources/fanart.jpg</fanart>
+				<banner></banner>
+				<clearlogo></clearlogo>
+				<screenshot></screenshot>
+		</assets>
+	</extension>
+</addon>
+</addons>
