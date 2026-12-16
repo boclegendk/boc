@@ -18,7 +18,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.program.boclegendwizard" name="[B][COLOR chartreuse]BOC LEGEND[/COLOR][/B]" version="1.1.0" provider-name="BOC LEGEND">
+<addon id="plugin.program.boclegendwizard" name="[B][COLOR chartreuse]BOC LEGEND[/COLOR][/B]" version="1.1.1" provider-name="BOC LEGEND">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.requests" version="2.31.0"/>
@@ -28,8 +28,8 @@
 	</extension>
 	<extension point="xbmc.service" library="service.py" />
 	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">BOC Legend is a custom build for Kodi. Has some code from Aftermath Wizard by Surfacingx. Skin Switch by OpenELEQ. Base code by BYB. Credits to them and all others who contributed. Please report any bugs to @slamious on Telegram/Twitter.</summary>
-		<description lang="en_GB">BOC LEGEND</description>
+		<summary lang="en_GB">BOC Legend Official Build Wizard</summary>
+		<description lang="en_GB"> Install and maintain the BOC LEGEND Kodi Builds with automatic account preservation</description>
 		<disclaimer lang="en_GB">This Addon contains no content</disclaimer>
 		<language>en</language>
 		<platform>all</platform>
