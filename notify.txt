@@ -15,5 +15,6 @@
 - Ultra-lean Movies & TV Shows build ([COLOR cyan]no IPTV/Live TV[/COLOR]).
 - Super fast boot & [COLOR lime]extra RAM headroom[/COLOR] for Fire Sticks.
 - If you want YouTube install [COLOR cyan]SmartTube[/COLOR].
+
 - [COLOR gold][B]Enjoy and Thanks For Supporting BOC Legend Custom Builds.[/B][/COLOR]
 - [COLOR lime][B]Always available ready to assist. You Know How to FIND me!![/B][/COLOR]
