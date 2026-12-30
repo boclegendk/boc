@@ -1,19 +1,18 @@
 8
 |||
 [COLOR gold][B]NEW BUILD: BOC LEGEND (v2.0) is now LIVE.[/B][/COLOR]
-- Added [COLOR lime]WORLD TV[/COLOR] to LIVE TV (Optional when Loop TV is not working until its UPDATED).
-- USING POV video Addon. Everything runs super smooth with [COLOR cyan]POVFLIX Skin.[/COLOR].
-- Added Aussie Live TV (AU Freeview SYD Channels.)
+- [COLOR lime][B]USING POVFLIX SKIN + POV video Addon. Everything runs super smooth.[/B][/COLOR].
+- Added Aussie Live TV + WORLD TV (AU Freeview SYD Channels.)
 - Added Loop Live TV GUIDE & Loop Sports.
-- General Performance & Database Cleanup.
 - If you want YouTube Install SmartTube.
 - Updated Movie & TV Trailers for a smoother playback and transition.
-- Bing Photos screensaver added.
 
 [COLOR gold][B]NEW BUILD: BOC LEGEND LITE (v1.5) is now LIVE.[/B][/COLOR]
-- Complete Overhaul of the Custom Build. It is [COLOR lime]Awesome[/COLOR].
-- Ultra-lean Movies & TV Shows build ([COLOR cyan]no IPTV/Live TV(it can be installed)[/COLOR]).
-- Super fast boot & [COLOR lime]extra RAM headroom[/COLOR] for ALL DEVICES.
+- [COLOR lime][B]USING POVFLIX SKIN + POV video Addon. Movies & TV Shows ONLY. It is[COLOR lime][B]Awesome!![/B][/COLOR].
+- If you want YouTube Install SmartTube.
+- Updated Movie & TV Trailers for a smoother playback and transition.
+- Super fast boot & extra RAM headroom for ALL DEVICES.
 
+- [COLOR gold][B]On BOTH BUILDS Auto Saves and Restores Account Manager when Updating BUILDS.[/B][/COLOR]
 - [COLOR gold][B]Enjoy and Thanks For Supporting BOC Legend Custom Builds.[/B][/COLOR]
 - [COLOR lime][B]Always available ready to assist. You Know How to FIND me!![/B][/COLOR]
