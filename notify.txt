@@ -1,14 +1,14 @@
 8
 |||
 [COLOR gold][B]NEW BUILD: BOC LEGEND (v2.0) is now LIVE.[/B][/COLOR]
-- [COLOR lime][B]USING POVFLIX SKIN + POV video Addon. Everything runs super smooth.[/B][/COLOR].
+- [COLOR lime][B]USING POVFLIX SKIN + POV video Addon. Everything runs super smooth.[/B][/COLOR]
 - Added Aussie Live TV + WORLD TV (AU Freeview SYD Channels.)
 - Added Loop Live TV GUIDE & Loop Sports.
 - If you want YouTube Install SmartTube.
 - Updated Movie & TV Trailers for a smoother playback and transition.
 
 [COLOR gold][B]NEW BUILD: BOC LEGEND LITE (v1.5) is now LIVE.[/B][/COLOR]
-- [COLOR lime][B]USING POVFLIX SKIN + POV video Addon. Movies & TV Shows ONLY. It is Awesome!![/B][/COLOR].
+- [COLOR lime][B]USING POVFLIX SKIN + POV video Addon. Movies & TV Shows ONLY. It is Awesome!![/B][/COLOR]
 - If you want YouTube Install SmartTube.
 - Updated Movie & TV Trailers for a smoother playback and transition.
 - Super fast boot & extra RAM headroom for ALL DEVICES.
