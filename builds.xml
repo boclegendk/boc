@@ -1,18 +1,18 @@
 <builds>
   <build>
     <name>BOC LEGEND</name>
-    <version>1.9</version>
+    <version>2.0</version>
     <icon>https://raw.githubusercontent.com/boclegendk/boc/main/icon.jpg</icon>
     <fanart>https://raw.githubusercontent.com/boclegendk/boc/main/fanart.jpg</fanart>
-    <description>Custom Netflix-style Povflix + POV video addon incl Aussie LIVE TV, LOOP LIVE TV and LOOP SPORTS. build by BOC LEGEND,</description>
+    <description>Custom Netflix-Style Povflix incl Aussie LIVE+TV WORLD TV : LOOP LIVE TV GUIDE and LOOP SPORTS. build by BOC LEGEND,</description>
 <url>https://www.dropbox.com/scl/fi/m4y9ggil0lxxojxryapkk/BOC11226c.zip?rlkey=gxkjoy1chpos9txbzfkhvl41u&st=kvrhla2k&dl=1</url>
   </build>
    <build>
     <name>BOC LEGEND LITE</name>
-    <version>1.4</version>
+    <version>1.5</version>
     <icon>https://raw.githubusercontent.com/boclegendk/boc/main/icon.jpg</icon>
     <fanart>https://raw.githubusercontent.com/boclegendk/boc/main/fanart.jpg</fanart>
-    <description>Custom Netflix-style Povflix + Redlight build by BOC LEGEND Lean fast Movies TV Shows build (no Live TV/IPTV).</description>
+    <description>Custom Netflix-Style Povflix For Movies and TV Shows ONLY build by BOC LEGEND(no Live TV/IPTV it can be added).</description>
 <url>https://www.dropbox.com/scl/fi/jxtraxkc2u0n2ftqfh7i7/BOC-Lite.zip?rlkey=qk5r0lfrpnwfvsu7yk1yuhq5y&st=0stxrqim&dl=1</url>
    </build>
 </builds>
