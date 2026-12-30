@@ -13,7 +13,7 @@
 - Updated Movie & TV Trailers for a smoother playback and transition.
 - Super fast boot & extra RAM headroom for ALL DEVICES.
 
-- [COLOR cyan][B]On BOTH BUILDS: Account Manager Auto Saves and Restores YOUR DATA when Updating BUILDS.[/B][/COLOR]
+- [COLOR aqua][B]On BOTH BUILDS: Account Manager Auto Saves and Restores YOUR DATA when Updating BUILDS.[/B][/COLOR]
 
 - [COLOR gold][B]Enjoy and Thanks For Supporting BOC Legend Custom Builds.[/B][/COLOR]
 - [COLOR lime][B]Always available ready to assist. You Know How to FIND me!![/B][/COLOR]
